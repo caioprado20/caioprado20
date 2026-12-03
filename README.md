@@ -1,4 +1,4 @@
-## Hi there 👋
+
 <div align="center">
   <h1>Olá, eu sou o Caio Almeida Prado 👋</h1>
   <p><strong>Estudante de Ciência da Computação (UNAMA) | Desenvolvimento Backend, Banco de Dados & Cibersegurança | Bacharel e Licenciado em Ciências Sociais (UFPA)</strong></p>
